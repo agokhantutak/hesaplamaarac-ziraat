@@ -1,4 +1,4 @@
-[index.html.html](https://github.com/user-attachments/files/36961291/index.html.html)
+[index.html.html](https://github.com/user-attachments/files/36961979/index.html.html)
 <!doctype html>
 <html lang="tr">
 <head>
@@ -84,7 +84,7 @@ td:empty{display:none}
 <h2>Banka bilgileri</h2>
 <div class="box scroll" id="oran"></div>
 <div class="box scroll" id="yasT" style="margin-top:12px"><table><tr><th>Yaş</th><th>Masraf (hayat sigortası, TARSİM, komisyon, tahsis ücreti)</th></tr><tr><td>18–40</td><td>%5</td></tr><tr><td>41–55</td><td>%7</td></tr><tr><td>56–65</td><td>%9</td></tr></table></div>
-<div class="info">Sonuçlar tahminidir; bağlayıcı olan bankanın ödeme planıdır. İndirim oranları ve limitler ikincil kaynaklardan derlenmiştir. Masraf kredi başında bir kez, BSMV ödediğiniz faiz üzerinden hesaplanır. Faiz gün bazlı değil dönemliktir.</div>
+<div class="info">Sonuçlar tahminidir; bağlayıcı olan bankanın ödeme planıdır. İndirim oranları ve limitler 8039 sayılı Karar’ın mevzuat.gov.tr’deki metnine göre kontrol edilmiştir. Masraf kredi başında bir kez, BSMV ödediğiniz faiz üzerinden hesaplanır. Faiz gün bazlı değil dönemliktir.</div>
 </main>
 <script>
 const G=['Kadın / genç çiftçi',15,15],O=['1. derece tarımsal örgüt',10,10],P=['Planlı üretim',20,20],S=['Sözleşmeli üretim',0,15],A=['Atıl işletme alımı',10,0],Y=['Kendi yemini üretme / mera',0,5],E=['Yenilenebilir / atık enerji',5,5],B=['Organize tarım bölgesi',15,15],M=['Yurt içinde üretilen makine',25,0],H=['Yurt içinde doğan hayvan',5,5];
@@ -96,46 +96,61 @@ const K=[
 ['Hastalıktan ari hayvancılık',8e7,70,70,[S,['AB onaylı süt çiftliği',5,5],H,G,E,B,O]],
 ['Arıcılık',1e7,50,50,[S,['Gezginci arıcılık',10,10],G,O],85],
 ['Kanatlı',2e7,25,50,[P,S,['Damızlık yetiştiriciliği',25,25],A,G,E,['Yerli hat',10,10],O]],
-['Su ürünleri',4e7,50,50,[P,S,['Su ürünleri yetiştiriciliği',10,10],G,E,['12 m altı avcılık gemisi',10,10],['Kooperatif / birlik üyeliği',10,10],B,O]],
-['Kapalı ortamda bitkisel üretim',1e8,50,50,[S,['Yurt içi sertifikalı tohum/fide',10,10],['Organik / iyi tarım',5,0],G,['Yenilenebilir enerji',20,20],['Yağmur suyu hasadı',10,0],B,O]],
-['Temel hayvansal üretim',0,50,50,[P,S,A,Y,H,G,E,O]],
-['Temel bitkisel üretim (300 bin TL’ye kadar)',3e5,100,100,[]],
+['Su ürünleri',4e7,50,50,[P,S,['Su ürünleri yetiştiriciliği',10,10],G,E,['12 m altı avcılık gemisi',10,10],['Av aracı markalama / gemi izleme sistemi',10,10],['Kooperatif / birlik üyeliği',10,10],B,O]],
+['Kapalı ortamda bitkisel üretim',1e8,50,50,[S,['Yurt içi sertifikalı tohum/fide',10,10],['Organik / iyi tarım',0,5],['Entegre ve kontrollü ürün yönetimi',0,10],G,['Yenilenebilir enerji',20,20],['Yağmur suyu hasadı',10,0],B,O]],
+['Temel hayvansal üretim',1e7,50,50,[P,S,A,Y,H,G,E,O]],
+['Temel bitkisel üretim',1e7,50,50,[P,S,['Yurt içi sertifikalı tohum / fide',10,10],['Basınçlı sulama sistemi',0,10],['Organik / iyi tarım',0,5],G,O]],
 ['Traktör',2e6,25,null,[M,O]],
 ['Tarım makineleri (traktör hariç)',1e7,50,null,[M,O]],
 ['Basınçlı sulama',15e6,75,null,[M]],
-['Arazi alımı',1e7,25,null,[]]];
+['Arazi alımı',1e7,25,null,[]],
+['Yem bitkisi üretimi',2e7,75,75,[P,S,['Yurt içi sertifikalı tohum / fide',0,10],['Basınçlı sulama sistemi',0,10],G]],
+['Sertifikalı tohum / fide / fidan üretimi',8e7,100,100,[]],
+['Süs, tıbbi ve aromatik bitkiler',3e7,50,50,[S,['Basınçlı sulama sistemi',0,10],G,B],80],
+['Meyve yetiştiriciliği ve bağcılık',4e7,75,75,[P,S,['Yurt içi sertifikalı tohum / fide',10,10],['Basınçlı sulama sistemi',0,10],['Organik / iyi tarım',0,5],G]],
+['Tarım makineleri parkı',2e7,75,null,[M,O]],
+['Lisanslı depoculuk',15e7,50,null,[]],
+['ELÜS karşılığı kredi',15e6,null,100,[]],
+['Soğuk hava deposu',4e7,50,null,[B],65],
+['Tarımsal ürün işleme',3e7,50,50,[B],65,65],
+['Sözleşmeli üretim yaptıranlar',2e8,null,50,[['Planlı üretim',0,20]],0,70],
+['Tarımsal elektrik bedeli',5e6,null,100,[]],
+['Tarımsal yenilenebilir enerji',15e6,75,null,[M,B,O]],
+['Biyo-tarım',15e6,50,50,[]],
+['Tarımsal Ar-Ge',1e7,50,50,[]]];
 
 const $=id=>document.getElementById(id),tl=n=>n.toLocaleString('tr-TR',{maximumFractionDigits:0})+' TL',yz=n=>'%'+n.toLocaleString('tr-TR',{maximumFractionDigits:2});
-const GR=[['Hayvancılık',[0,1,2,3,4,5,6,8]],['Bitkisel',[7,9]],['Makine / sulama',[10,11,12]],['Arazi',[13]]],PRE=[2,1,10];
+const GR=[['Hayvancılık',[0,1,2,3,4,5,6,8]],['Bitkisel',[7,9,14,15,16,17]],['Makine / enerji',[10,11,12,18,25,24]],['Depo / diğer',[13,19,20,21,22,23,26,27]]],NOT={20:'Senet tutarının en fazla %75’i, en fazla 9 ay vade, tek ödeme.',22:'Mikro ve küçük işletmeler ile tarımsal örgütler yararlanabilir.',23:'Üretim yaptıran gerçek / tüzel kişiler içindir.',24:'Gecikmiş tarımsal elektrik borcu olmamalı.'},PRE=[2,1,10];
 let k=0,t='y',x=[];
 const op=(a,v)=>a.map(([d,l])=>`<option value="${d}"${d==v?' selected':''}>${l}</option>`).join('');
-$('v').innerHTML=op([1,2,3,4,5,6,7].map(n=>[n,n+' yıl']),5);
-function sec(n){k=n;t='y';x=[];ciz()}
+
+function sec(n){k=n;t=K[n][2]==null?'i':'y';x=[];ciz()}
 function ciz(){
-const K_=K[k],g=GR.findIndex(a=>a[1].includes(k));
+const K_=K[k],g=GR.findIndex(a=>a[1].includes(k)),el=k==20,vl=el?[3,6,9].map(n=>[n,n+' ay']):[1,2,3,4,5,6,7].map(n=>[n*12,n+' yıl']),vs=+$('v').value;
+$('v').innerHTML=op(vl,vl.some(q=>q[0]==vs)?vs:el?9:60);$('s').disabled=$('o').disabled=el;
 $('grup').innerHTML=GR.map((a,i)=>`<button data-g="${i}" class="${i==g?'on':''}">${a[0]}</button>`).join('');
 $('k').innerHTML=op(GR[g][1].map(i=>[i,K[i][0]]),k);
-$('tur').innerHTML=`<button data-t="y" class="${t=='y'?'on':''}">Yatırım</button>`+(K_[3]!=null?`<button data-t="i" class="${t=='i'?'on':''}">İşletme</button>`:'');
+$('tur').innerHTML=(K_[2]!=null?`<button data-t="y" class="${t=='y'?'on':''}">Yatırım</button>`:'')+(K_[3]!=null?`<button data-t="i" class="${t=='i'?'on':''}">İşletme</button>`:'');
 $('chips').innerHTML=K_[4].map((e,j)=>{const d=e[t=='y'?1:2];return d?`<button class="chip${x.includes(j)?' on':''}" data-x="${j}" aria-pressed="${x.includes(j)}">${e[0]} +${d}</button>`:''}).join('');
 yaz()}
 function yaz(){
 const K_=K[k],y=t=='y',P=+$('a').value.replace(/\D/g,''),yas=+$('yas').value,c=Math.max(0,+$('c').value)/100,b=Math.max(0,+$('b').value)/100;
-const d=Math.min(K_[y?2:3]+x.reduce((s,j)=>s+K_[4][j][y?1:2],0),y&&K_[5]||100)/100;
-let r=c*(1-d);if(k==8)r=P>3e5?r*(P-3e5)/P:0;
-$('bilgi').innerHTML=`Faiz indirimi: <b>${yz(d*100)}</b>${k==8?' (ilk 300.000 TL faizsiz)':''}. Net yıllık faiz: <b>${yz(r*100)}</b>.${K_[1]?' Üst limit: '+tl(K_[1])+'.':''}${K_[1]&&P>K_[1]?' <b>Tutar limiti aşıyor.</b>':''}`;
+const d=Math.min(K_[y?2:3]+x.reduce((s,j)=>s+K_[4][j][y?1:2],0),K_[y?5:6]||100)/100;
+const kad=k==8||k==9;let r=c*(1-d);if(kad)r=P>3e5?r*(P-3e5)/P:0;
+$('bilgi').innerHTML=(NOT[k]?NOT[k]+' ':'')+`${kad?(P>3e5?`İlk 300.000 TL: <b>%100</b> indirim. Üzeri (${tl(P-3e5)}): <b>${yz(d*100)}</b> indirim. Ortalama net yıllık faiz`:`300.000 TL’ye kadar <b>%100</b> indirim. Net yıllık faiz`):`Faiz indirimi: <b>${yz(d*100)}</b>. Net yıllık faiz`}: <b>${yz(r*100)}</b>.${K_[1]?' Üst limit: '+tl(K_[1])+'.':''}${K_[1]&&P>K_[1]?' <b>Tutar limiti aşıyor.</b>':''}`;
 $('pre').innerHTML=PRE.map(i=>`<button class="pre" data-p="${i}"><span>${K[i][0]}</span><b>${yz(c*(100-K[i][2]))} yıllık</b></button>`).join('');
 if(!(P>0)||!(yas>=18&&yas<=65)){$('sonuc').innerHTML='<p>Hesaplama için kredi tutarını ve 18–65 arasında bir yaş girin.</p>';$('plan').innerHTML='';return}
-const step=+$('s').value,v=+$('v').value,n=v*12/step,o=Math.min(+$('o').value,v-1),g=o*12/step,m=n-g,per=r*step/12,pb=per*(1+b),tak=pb?P*pb/(1-Math.pow(1+pb,-m)):P/m;
+const el=k==20,v=+$('v').value,step=el?v:+$('s').value,n=v/step,o=el?0:Math.min(+$('o').value,v/12-1),g=o*12/step,m=n-g,per=r*step/12,pb=per*(1+b),tak=pb?P*pb/(1-Math.pow(1+pb,-m)):P/m;
 let bal=P,F=0,B=0,tam=0,R=[];
 for(let i=1;i<=n;i++){const f=bal*per,bs=f*b,an=i<=g?0:$('m').value=='a'||!pb?P/m:tak-f-bs;tam+=bal*c*step/12;bal=Math.max(0,bal-an);F+=f;B+=bs;R.push([i*step,an,f,bs,an+f+bs,bal])}
 const mo=yas<=40?5:yas<=55?7:9,M=P*mo/100;
 let lo=0,hi=100;for(let i=0;i<80;i++){const z=(lo+hi)/2;R.reduce((s,w)=>s+w[4]/Math.pow(1+z,w[0]/12),0)>P-M?lo=z:hi=z}
-const ad={12:'yıllık',6:'6 aylık',3:'3 aylık',1:'aylık'}[step],st=(l,v)=>`<div><small>${l}</small><b>${v}</b></div>`;
-$('sonuc').innerHTML=`<small>TAHMİNİ ${ad.toLocaleUpperCase('tr-TR')} TAKSİT (BSMV dahil)</small><div class="big">${tl(R[g][4])}</div><small>${g?'Ödemesiz dönem taksiti: '+tl(R[0][4])+'. ':''}${$('m').value=='a'?'Taksit her dönem azalır. ':''}${+$('o').value>o?'Ödemesiz süre vadeye göre kısaltıldı.':''}</small><div class="stats">`+
+const ad=el?'vade sonu':{12:'yıllık',6:'6 aylık',3:'3 aylık',1:'aylık'}[step],st=(l,v)=>`<div><small>${l}</small><b>${v}</b></div>`;
+$('sonuc').innerHTML=`<small>TAHMİNİ ${ad.toLocaleUpperCase('tr-TR')} TAKSİT (BSMV dahil)</small><div class="big">${tl(R[g][4])}</div><small>${g?'Ödemesiz dönem taksiti: '+tl(R[0][4])+'. ':''}${$('m').value=='a'?'Taksit her dönem azalır. ':''}${!el&&+$('o').value>o?'Ödemesiz süre vadeye göre kısaltıldı.':''}</small><div class="stats">`+
 st('Toplam geri ödeme',tl(P+F+B))+st('Toplam faiz',tl(F))+st('BSMV ('+yz(b*100)+')',tl(B))+st('Masraf ('+yz(mo)+')',tl(M))+st('Elinize geçen',tl(P-M))+st('Toplam maliyet',tl(F+B+M))+st('Yıllık efektif maliyet',yz(lo*100))+st('Faiz desteği kazancı',tl(tam-F))+'</div><small>Maliyet = faiz + BSMV + masraf.</small>';
 const tr=a=>'<tr>'+a.map(q=>`<td>${q}</td>`).join('')+'</tr>';
 $('plan').innerHTML='<table><thead><tr>'+['Taksit','Ay','Anapara','Faiz','BSMV','Taksit tutarı','Kalan anapara'].map(h=>`<th>${h}</th>`).join('')+'</tr></thead><tbody>'+R.map((w,i)=>tr([i+1,w[0],...w.slice(1).map(tl)])).join('')+'</tbody><tfoot>'+tr(['Toplam','',tl(P),tl(F),tl(B),tl(P+F+B),''])+'</tfoot></table>';etiket('plan')}
-$('oran').innerHTML='<table><tr><th>Konu</th><th>Yatırım indirimi</th><th>İşletme indirimi</th><th>Üst limit</th></tr>'+K.map(a=>`<tr><td>${a[0]}</td><td>${yz(a[2])}</td><td>${a[3]==null?'-':yz(a[3])}</td><td>${a[1]?tl(a[1]):'-'}</td></tr>`).join('')+'</table>';
+$('oran').innerHTML='<table><tr><th>Konu</th><th>Yatırım indirimi</th><th>İşletme indirimi</th><th>Üst limit</th></tr>'+K.map((a,i)=>{const q=v=>v==null?'-':i==8||i==9?'300 bine kadar %100, üzeri '+yz(v):yz(v);return`<tr><td>${a[0]}</td><td>${q(a[2])}</td><td>${q(a[3])}</td><td>${a[1]?tl(a[1]):'-'}</td></tr>`}).join('')+'</table>';
 function etiket(id){const q=$(id).querySelector('table');if(!q)return;const h=[...q.rows[0].cells].map(c=>c.textContent);[...q.rows].slice(1).forEach(r=>[...r.cells].forEach((c,i)=>c.dataset.l=h[i]))}
 etiket('oran');etiket('yasT');
 document.addEventListener('click',e=>{const q=e.target.closest('button');if(!q)return;const d=q.dataset;
