@@ -1,0 +1,1 @@
+Bu araç ziraat bankasının tarım kredilerinde faiz indirim oranlarını hesaplar araçtır.Sonuçlar tahminidir; bağlayıcı olan bankanın ödeme planıdır. İndirim oranları ve limitler ikincil kaynaklardan derlenmiştir. Masraf kredi başında bir kez, BSMV ödediğiniz faiz üzerinden hesaplanır. Faiz gün bazlı değil dönemliktir.
